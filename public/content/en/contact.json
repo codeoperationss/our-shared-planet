@@ -1,0 +1,13 @@
+{
+    "title":"The Biospthere Pact - Sign Up/Contact",
+    "contactTitle":"Sign Up Form!",
+    "contactLegend": "Join us in achieving our SDGs! ☺",
+
+        
+    "firstName": "First Name* ",
+    "lastName": "Last Name:* ",
+    "email": "Email*",
+    "comments": "Comments: (Feel free to leave a question!).",
+    "subButton": "Submit Form",
+    "reqMessage": "Please complete all required fields."
+}

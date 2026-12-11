@@ -1,0 +1,20 @@
+{
+    "title": "The Biosphere Pact - About Us",
+    "aboutgroup": {
+    "M8logo": {"src": "images/M8img.svg","alt": "The M8 Group logo"
+    },
+    "haboutus": "About Us",
+    "intro": "We are a team of four students at the University of East Anglia. This website focuses on three of the UN Sustainable Development Goals: Climate Action, Life Below Water and Life on Land. The site is aimed at local policy makers, so our aim was to present each goal and its solutions in a clear, accessible way. Each of us owned one part of the site from start to finish, and we then brought it all together under one shared design."
+    },
+    "employees": [        
+        {"name": "Bartosz Wojcik","role": "Team Lead", "info": "As team leader, I coordinated the group, split up the work and kept track of everyone's progress. I set up our GitHub repository and the file structure the team built on. I also created this About Us page, including its JSON content and the JavaScript that loads it. ", "photo": {"src":"images/Bartosz.jpg", "alt":"Photo of Bartosz Wojcik"}},
+        {"name": "Kurtis Malonga","role": "Designer and Script Engineer" ,"info": "I built the home page, the first thing visitors see when they arrive on the site. I was also responsible for the final design of the whole website, making sure every page has the same look and feel, from the layout to the colours and styling. I also helped the team with JavaScript, especially the visual side, such as setting up the navigation bar animations. " , "photo":{"src": "images/Kurtis.jpg" ,"alt":"Photo of Kurtis Malonga "}},
+        {"name": "Andoni Neophitou","role": "Researcher and Documentation","info": "I created the Goals page, which presents our three chosen goals and the solutions for each. I also looked for features that would make the site more engaging, such as the animations on the navigation bar, and brought extra creative ideas to the overall design. On top of that, I helped write the project's documentation. ", "photo":{"src": "images/Andoni.jpg" ,"alt":"Photo of Andoni Neophitou"}},
+        {"name": "Toby Paniwnyk","role": "Server-side Engineer","info": "I built the sign-up form page, including its content and the scripts behind it. That covers the client side, where entries are checked before they're sent, and the server side, which receives each submission, stores it and tells the user whether it went through." , "photo":{"src": "images/Toby.jpg" ,"alt":"Photo of Toby Paniwnyk"}}
+    ]
+        
+    
+
+
+
+}
